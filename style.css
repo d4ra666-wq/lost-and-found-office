@@ -205,3 +205,38 @@ body {
   flex-direction: column;
   gap: 5px
 }
+
+@media (max-width: 935px) {
+  
+  .header__nav {
+    gap: 12px;
+  }
+
+  .header__logo {
+    font-size: 22px;
+  }
+
+  .header__a {
+    font-size: 14px;
+  }
+
+  .header__button {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 575px) {
+
+  .button__text {
+    font-size: 12px;
+  }
+
+  .howitworks__cards {
+    grid-template-columns: repeat(1 , 1fr);
+  }
+
+  .footer__right {
+    font-size: 8px;
+  }
+
+}
